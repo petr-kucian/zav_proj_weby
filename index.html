@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportTrack</title>
+    <link rel="stylesheet" href="zav_projekt.css">
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#B02E0C">
+</head>
+<body>
+<header>
+        <img src="img/ST_logo_512.png" alt="Logo">
+        <h1>SportTrack</h1>
+    </header>
+
+    <div class="container">
+
+        <aside>
+            <ul>
+                <a href="index.html" class="actual"><li>Dashboard</li></a>
+                <a href="statistiky.html"><li>Statistiky hráčů</li></a>
+                <a href="trenink.html"><li>Trénink</li></a>
+                <a href="jidelnicek.html"><li>Jídelníček</li></a>
+            </ul>
+        </aside>
+
+        <main>
+         <h2>Vítej v aplikaci SportTrack!</h2>
+         <p class="gap">SportTrack je sportovní asistent, který ti pomůže sledovat tvůj výkon, plánovat tréninky a kontrolovat jídelníček na jednom místě.</p>
+         
+         <p class="gapsmall">V levém menu si můžeš vybrat jednotlivé sekce:</p>
+         <ul>
+            <li><strong>Statistiky hráčů</strong> – přehled výkonů a statistik sportovců</li>
+            <li><strong>Trénink</strong> – zapisování vlastních výkonů a tvorba tréninkového plánu</li>
+            <li><strong>Jídelníček</strong> – sledování kalorického příjmu a makroživin</li>
+         </ul>
+
+         <div class="card gapcard">
+
+    <h3>Dnešní přehled</h3>
+
+    <div id="todayOverview">
+
+        <p>
+            Zatím nejsou žádná data k zobrazení.
+        </p>
+
+    </div>
+
+</div>
+
+        <div class="card gapcard">
+         <h3>Tip pro tebe</h3>
+         <p>Pravidelné zapisování tréninků ti pomůže sledovat dlouhodobý progres a zlepšení výkonu.</p>
+         </div>
+        </main>
+
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>

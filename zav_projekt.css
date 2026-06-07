@@ -1,0 +1,410 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#F1E9DB;
+    color:#221D23;
+    font-family:Arial, Helvetica, sans-serif;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* ======================
+   HEADER
+====================== */
+header{
+    background-color:#B02E0C;
+    color:#F1E9DB;
+    padding:20px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h1{
+    color:#F1E9DB;
+}
+
+/* ======================
+   LAYOUT
+====================== */
+.container{
+    flex:1;
+    display:flex;
+}
+
+/* LEFT MENU */
+aside {
+    width: 250px;
+    background-color: #221D23;
+    color: #F1E9DB;
+
+    position: sticky;
+    top: 0;
+    height: 100vh;        /* zabere celou výšku */
+    overflow-y: auto;     /* když bude moc položek, scrolluje se jen menu */
+}
+
+aside ul{
+    list-style:none;
+}
+
+aside li{
+    padding:18px;
+    border-bottom:1px solid rgba(241,233,219,0.15);
+    cursor:pointer;
+    transition:0.3s;
+}
+
+aside li:hover{
+    background-color:#B02E0C;
+}
+
+/* ======================
+   MAIN CONTENT
+====================== */
+main{
+    flex:1;
+    padding:30px;
+}
+
+main h2{
+    color:#B02E0C;
+    margin-bottom:15px;
+}
+
+/* ======================
+   CARDS
+====================== */
+.card{
+    background-color:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ======================
+   FORMS
+====================== */
+.form-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:15px;
+}
+
+.form-group label{
+    margin-bottom:5px;
+}
+
+.form-group input,
+.form-group textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+/* ======================
+   BUTTONS
+====================== */
+button{
+    background-color:#B02E0C;
+    color:#F1E9DB;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+/* ======================
+   LINKS
+====================== */
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+a:visited{
+    color: inherit;
+}
+
+a:focus,
+a:active{
+    outline: none;
+}
+
+aside a.actual li{
+    background-color:#B02E0C;
+    color:#F1E9DB;
+}
+
+/* ======================
+   GAP UTILITIES
+====================== */
+.gap{
+    padding-top:20px;
+    padding-bottom:20px;
+}
+
+.gapsmall{
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+.gapcard{
+    margin:20px;
+}
+
+/* ======================
+   PLAN LIST
+====================== */
+.plan-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    background: #F1E9DB;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.plan-content{
+    flex:1;
+}
+
+.plan-actions{
+    display:flex;
+    gap:6px;
+    margin-left:auto;
+}
+
+/* ======================
+   PERFORMANCE TABLE (HISTORY)
+====================== */
+#performanceTable{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0 12px;
+}
+
+#performanceTable tbody tr{
+    background:#F1E9DB;
+    border-radius:8px;
+}
+
+#performanceTable td{
+    padding:12px;
+    vertical-align:middle;
+}
+
+/* zaoblení */
+#performanceTable td:first-child{
+    border-top-left-radius:8px;
+    border-bottom-left-radius:8px;
+}
+
+#performanceTable td:last-child{
+    border-top-right-radius:8px;
+    border-bottom-right-radius:8px;
+
+    text-align:right;
+    white-space:nowrap;
+}
+
+/* tlačítka vedle sebe */
+#performanceTable button{
+    margin-left:6px;
+}
+
+/* ======================
+   LISTS (players etc.)
+====================== */
+.players-container{
+    display:flex;
+    gap:30px;
+    margin-top:20px;
+}
+
+.players-list{
+    width:300px;
+    background:white;
+    border-radius:10px;
+    padding:20px;
+}
+
+.player-detail{
+    flex:1;
+    background:white;
+    border-radius:10px;
+    padding:20px;
+}
+
+.players-list ul{
+    list-style:none;
+}
+
+.players-list li{
+    padding:15px;
+    margin-bottom:10px;
+    background:#F1E9DB;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.players-list li:hover{
+    background:#B02E0C;
+    color:white;
+}
+
+/* ======================
+   SEARCH
+====================== */
+.search-container{
+    margin-top:20px;
+}
+
+.search-container input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+/* ======================
+   STATS GRID
+====================== */
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:15px;
+    margin-top:20px;
+}
+
+.stat-card{
+    background:#F1E9DB;
+    padding:15px;
+    border-radius:8px;
+}
+
+.stat-card h4{
+    color:#B02E0C;
+    margin-bottom:5px;
+}
+
+/* ======================
+   FOOTER
+====================== */
+footer{
+    background-color:#221D23;
+    color:#F1E9DB;
+    text-align:center;
+    padding:15px;
+}
+
+/* ======================
+   JÍDELNÍČEK - POLOŽKY
+====================== */
+
+.meal-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#F1E9DB;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:12px;
+}
+
+.meal-content{
+    flex:1;
+}
+
+.meal-actions{
+    display:flex;
+    gap:6px;
+}
+
+/* ======================
+   DENNÍ SOUČET
+====================== */
+
+.summary-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.summary-card{
+    background:#F1E9DB;
+    padding:15px;
+    border-radius:8px;
+    text-align:center;
+}
+
+
+
+/* ======================
+   JÍDELNÍČEK - GRID FORM
+====================== */
+
+.meal-form {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+
+/* každý input */
+.meal-form .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* LABELY zůstanou malé */
+.meal-form label {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+/* ===== ROZLOŽENÍ ===== */
+
+/* název */
+#mealName {
+    grid-column: span 6;
+}
+
+/* datum + typ */
+#mealDate {
+    grid-column: span 2;
+}
+
+#mealType {
+    grid-column: span 4;
+}
+
+/* makra */
+#mealCalories,
+#mealProtein,
+#mealFat,
+#mealCarbs,
+#mealWeight {
+    grid-column: span 1;
+}
+
+/* poznámka */
+#mealNote {
+    grid-column: span 6;
+    min-height: 70px;
+}
+
+/* button */
+.meal-form button {
+    grid-column: span 6;
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trénink</title>
+    <link rel="stylesheet" href="zav_projekt.css">
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#B02E0C">
+</head>
+<body>
+    <header>
+        <h1>SportTrack</h1>
+    </header>
+
+    <div class="container">
+
+        <aside>
+            <ul>
+                <a href="index.html"><li>Dashboard</li></a>
+                <a href="statistiky.html"><li>Statistiky hráčů</li></a>
+                <a href="trenink.html" class="actual"><li>Trénink</li></a>
+                <a href="jidelnicek.html"><li>Jídelníček</li></a>
+            </ul>
+        </aside>
+
+        <main>
+
+    <h2>Trénink</h2>
+
+    <div class="card">
+
+        <h3>Zapsat výkon</h3>
+
+        <form id="performanceForm">
+
+            <div class="form-group">
+                <label>Aktivita</label>
+                <input type="text" id="activity" required>
+            </div>
+
+            <div class="form-group">
+                <label>Datum</label>
+                <input type="date" id="performanceDate" required>
+            </div>
+
+            <div class="form-group">
+                <label>Délka (minuty)</label>
+                <input type="number" id="duration">
+            </div>
+
+            <div class="form-group">
+                <label>Počet opakování</label>
+                <input type="number" id="repetitions">
+            </div>
+
+            <div class="form-group">
+                <label>Poznámka</label>
+                <textarea id="notes"></textarea>
+            </div>
+
+            <button type="submit">Uložit výkon</button>
+
+        </form>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Historie výkonů</h3>
+
+        <table id="performanceTable">
+
+            <thead>
+                <tr>
+                    <th>Datum</th>
+                    <th>Aktivita</th>
+                    <th>Délka</th>
+                    <th>Opakování</th>
+                    <th>Poznámka</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Tréninkový plán</h3>
+
+        <form id="planForm">
+
+            <div class="form-group">
+                <label>Datum</label>
+                <input type="date" id="planDate">
+            </div>
+
+            <div class="form-group">
+                <label>Typ tréninku</label>
+                <input type="text" id="planType">
+            </div>
+
+            <button type="submit">
+                Přidat do plánu
+            </button>
+
+        </form>
+
+        <div id="planList" class="gap"></div>
+
+    </div>
+
+</main>
+
+    <script src="zav_projekt_trenink.js" defer></script>
+</body>
+</html>
